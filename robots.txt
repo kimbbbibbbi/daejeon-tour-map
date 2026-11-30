@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimbbbibbbi.github.io/daejeon-tour_map/sitemap.xml
